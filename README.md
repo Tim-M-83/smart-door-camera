@@ -263,7 +263,6 @@ Via the display portal → tab **Image** you can adjust the camera's image param
 
 Both modules are housed in custom 3D-printed enclosures. The display housing has an on/off toggle switch and a USB-C port; the camera housing exposes the external WiFi antenna and sits on a small mount.
 
-Here you can find the 3D-print files: https://makerworld.com/en/models/2956182-smart-door-camera
 ---
 
 ## License
